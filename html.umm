@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Elina 💗</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    overflow:hidden;
+}
+
+.card{
+    max-width:700px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    text-align:left;
+    line-height:1.6;
+}
+
+h1{
+    text-align:center;
+    color:#ff4d6d;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);opacity:1;}
+    100%{transform:translateY(-100vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>For Elina 🫠</h1>
+
+<p>
+Yrrrr elina honestly I’ve met a lot of people before and talked to many, but none of them ever made me feel the way you do. with most people it’s just normal conversation, it comes and goes… but with you it’s different and somehow you became important to me without even trying umm... the way you talk, the way you laugh, the way you send your pictures and then act like it’s nothing while my heart is literally struggling to stay calm 😭 u seriously made me blush,melt and get shocked at the same time ahemmm...and honestly u can't just send pictures like that and expect me to act normal yrrr....that should come with a warning bc my heart clearly forgets how to behave every time u do that😶and um seriously though.... if u keep sending pics like that my heart might actually file a complaint against u 😭🫠 it just hits different ahemmmm..... sometimes I catch myself smiling at my phone like an idiot when we’re talking and I realize it’s bc of you and the funny part is I didn’t even notice when it happened, you just slowly became the person I look forward to the most every day and I swear there’s something about you that makes you impossible to replace, bc I’ve met many people before but none of them ever felt like you do and honestly I really appreciate u a lot. ngl but I'm pretty sure if u were in front of me I'd probably forget what I was Abt to say and just look at u for a moment...bc u really have that kind of effect on me 🫠
+</p>
+
+</div>
+
+<script>
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="💗";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+10)+"px";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,400);
+</script>
+
+</body>
+</html>
